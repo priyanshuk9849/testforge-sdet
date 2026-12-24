@@ -1,0 +1,25 @@
+test_authorization (test_engine.AppTests.test_authorization) ... ok
+test_fixture_and_report (test_engine.AppTests.test_fixture_and_report) ... ok
+test_home_and_assets (test_engine.AppTests.test_home_and_assets) ... ok
+test_missing_report (test_engine.AppTests.test_missing_report) ... ok
+test_repository_demo (test_engine.AppTests.test_repository_demo) ... ok
+test_advisory_fallback (test_engine.EngineTests.test_advisory_fallback) ... ok
+test_api_request_budget (test_engine.EngineTests.test_api_request_budget) ... ok
+test_api_seeded_failure (test_engine.EngineTests.test_api_seeded_failure) ... ok
+test_excluded_routes (test_engine.EngineTests.test_excluded_routes) ... ok
+test_export (test_engine.EngineTests.test_export) ... ok
+test_express (test_engine.EngineTests.test_express) ... ok
+test_five_real_http_fixtures (test_engine.EngineTests.test_five_real_http_fixtures) ... ok
+test_github_scope (test_engine.EngineTests.test_github_scope) ... ok
+test_no_contract_no_request (test_engine.EngineTests.test_no_contract_no_request) ... ok
+test_no_source_execution (test_engine.EngineTests.test_no_source_execution) ... ok
+test_dns_mixed (test_engine.NetworkTests.test_dns_mixed) ... ok
+test_dns_private (test_engine.NetworkTests.test_dns_private) ... ok
+test_private_fixture_route (test_engine.NetworkTests.test_private_fixture_route) ... ok
+test_private_targets (test_engine.NetworkTests.test_private_targets) ... ok
+test_redirect_unfollowed (test_engine.NetworkTests.test_redirect_unfollowed) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.238s
+
+OK

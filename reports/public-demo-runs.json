@@ -1,0 +1,1094 @@
+[
+  {
+    "run_id": "389250786d63",
+    "mode": "website",
+    "target": "https://the-internet.herokuapp.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html;charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "18083 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "4689.3 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "The Internet",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/1 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://the-internet.herokuapp.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 1,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "The Internet",
+      "links": 81,
+      "forms": 0,
+      "inputs": 1,
+      "images": 1,
+      "scripts": 7
+    },
+    "elapsed_ms": 4691,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "e1126c3cd6d2",
+    "mode": "website",
+    "target": "https://www.saucedemo.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.saucedemo.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "1349 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "4400.9 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Swag Labs",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "0 H1 element(s)",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/0 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://www.saucedemo.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 10,
+      "FAIL": 0,
+      "REVIEW": 2,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "Swag Labs",
+      "links": 0,
+      "forms": 0,
+      "inputs": 0,
+      "images": 0,
+      "scripts": 2
+    },
+    "elapsed_ms": 4402,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "5cac8b6db86d",
+    "mode": "website",
+    "target": "https://automationexercise.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://automationexercise.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "52348 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "2106.7 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://automationexercise.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Automation Exercise",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://automationexercise.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "3 H1 element(s)",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/44 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "susbscribe_email",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://automationexercise.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://automationexercise.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 9,
+      "FAIL": 0,
+      "REVIEW": 3,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "Automation Exercise",
+      "links": 72,
+      "forms": 1,
+      "inputs": 1,
+      "images": 44,
+      "scripts": 9
+    },
+    "elapsed_ms": 2115,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "a7af26185d91",
+    "mode": "website",
+    "target": "https://practice.expandtesting.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "98820 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "3119.4 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Automation Testing Practice Website for QA and Developers | UI and APISUT",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/1 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "search-input",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://practice.expandtesting.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 10,
+      "FAIL": 0,
+      "REVIEW": 2,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "Automation Testing Practice Website for QA and Developers | UI and APISUT",
+      "links": 213,
+      "forms": 0,
+      "inputs": 1,
+      "images": 1,
+      "scripts": 18
+    },
+    "elapsed_ms": 3130,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "42033d13c357",
+    "mode": "website",
+    "target": "https://www.globalsqa.com/demo-site/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=UTF-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "73265 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "4748.1 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Demo Testing Site - GlobalSQATesting Demo Site | Practice Website For Automation - Global SQA",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en-US",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "0 H1 element(s)",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/1 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "s",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://www.globalsqa.com/demo-site/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 9,
+      "FAIL": 0,
+      "REVIEW": 3,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "Demo Testing Site - GlobalSQATesting Demo Site | Practice Website For Automation - Global SQA",
+      "links": 109,
+      "forms": 1,
+      "inputs": 1,
+      "images": 1,
+      "scripts": 50
+    },
+    "elapsed_ms": 4754,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "bf144c2647e1",
+    "mode": "website",
+    "target": "https://demoqa.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://demoqa.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "436 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "4772.1 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://demoqa.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "demosite",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://demoqa.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "0 H1 element(s)",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/0 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://demoqa.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://demoqa.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 10,
+      "FAIL": 0,
+      "REVIEW": 2,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "demosite",
+      "links": 0,
+      "forms": 0,
+      "inputs": 0,
+      "images": 0,
+      "scripts": 1
+    },
+    "elapsed_ms": 4773,
+    "engine": "Deterministic read-only QA"
+  },
+  {
+    "run_id": "a77de8faaac2",
+    "mode": "website",
+    "target": "https://practicetestautomation.com/",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practicetestautomation.com/",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=UTF-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "135764 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "3012.6 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Practice Test Automation | Learn Selenium WebDriver",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en-US",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/2 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "https://practicetestautomation.com/",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 1,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "Practice Test Automation | Learn Selenium WebDriver",
+      "links": 17,
+      "forms": 0,
+      "inputs": 0,
+      "images": 2,
+      "scripts": 16
+    },
+    "elapsed_ms": 3016,
+    "engine": "Deterministic read-only QA"
+  }
+]

@@ -1,0 +1,888 @@
+[
+  {
+    "run_id": "babb089d1724",
+    "mode": "website",
+    "target": "http://fixture.test/fixture/store",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "337 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "3.5 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Retail storefront",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/1 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/store",
+        "severity": "Medium"
+      }
+    ],
+    "counts": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 12,
+    "assets": {
+      "title": "Retail storefront",
+      "links": 1,
+      "forms": 0,
+      "inputs": 0,
+      "images": 1,
+      "scripts": 0
+    },
+    "elapsed_ms": 5,
+    "engine": "Deterministic read-only QA",
+    "fixture": "store",
+    "target_label": "Built-in synthetic site: store"
+  },
+  {
+    "run_id": "c110b6809121",
+    "mode": "website",
+    "target": "http://fixture.test/fixture/booking",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "331 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "1.4 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Travel booking",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/0 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/booking",
+        "severity": "Medium"
+      }
+    ],
+    "counts": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 12,
+    "assets": {
+      "title": "Travel booking",
+      "links": 0,
+      "forms": 1,
+      "inputs": 2,
+      "images": 0,
+      "scripts": 0
+    },
+    "elapsed_ms": 2,
+    "engine": "Deterministic read-only QA",
+    "fixture": "booking",
+    "target_label": "Built-in synthetic site: booking"
+  },
+  {
+    "run_id": "6ad90ce47760",
+    "mode": "website",
+    "target": "http://fixture.test/fixture/banking",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "212 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "1.2 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Wallet portal",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "False",
+        "status": "FAIL",
+        "category": "Responsive",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/0 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "1",
+        "status": "FAIL",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "amount, amount",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/banking",
+        "severity": "Medium"
+      }
+    ],
+    "counts": {
+      "PASS": 8,
+      "FAIL": 2,
+      "REVIEW": 1,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 12,
+    "assets": {
+      "title": "Wallet portal",
+      "links": 0,
+      "forms": 1,
+      "inputs": 2,
+      "images": 0,
+      "scripts": 0
+    },
+    "elapsed_ms": 1,
+    "engine": "Deterministic read-only QA",
+    "fixture": "banking",
+    "target_label": "Built-in synthetic site: banking"
+  },
+  {
+    "run_id": "f125c4fcf732",
+    "mode": "website",
+    "target": "http://fixture.test/fixture/support",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "252 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "1.2 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Support center",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "Missing",
+        "status": "FAIL",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "1 H1 element(s)",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "1/1 missing",
+        "status": "FAIL",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "1 candidate(s)",
+        "status": "REVIEW",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/support",
+        "severity": "Medium"
+      }
+    ],
+    "counts": {
+      "PASS": 8,
+      "FAIL": 2,
+      "REVIEW": 1,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 12,
+    "assets": {
+      "title": "Support center",
+      "links": 1,
+      "forms": 0,
+      "inputs": 0,
+      "images": 1,
+      "scripts": 0
+    },
+    "elapsed_ms": 2,
+    "engine": "Deterministic read-only QA",
+    "fixture": "support",
+    "target_label": "Built-in synthetic site: support"
+  },
+  {
+    "run_id": "7c3b2b4eada9",
+    "mode": "website",
+    "target": "http://fixture.test/fixture/portfolio",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "HTTP response status",
+        "expected": "2xx",
+        "actual": "200",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "High"
+      },
+      {
+        "id": "TF-002",
+        "name": "Content-Type header",
+        "expected": "Present",
+        "actual": "text/html; charset=utf-8",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-003",
+        "name": "Response body",
+        "expected": "Nonempty",
+        "actual": "277 bytes",
+        "status": "PASS",
+        "category": "HTTP",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-004",
+        "name": "Measured response duration",
+        "expected": "Observation only",
+        "actual": "0.9 ms",
+        "status": "INFO",
+        "category": "Performance",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Info"
+      },
+      {
+        "id": "TF-005",
+        "name": "Document title",
+        "expected": "Nonempty title",
+        "actual": "Missing",
+        "status": "FAIL",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "HTML language",
+        "expected": "lang specified",
+        "actual": "en",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-007",
+        "name": "Mobile viewport",
+        "expected": "Viewport meta present",
+        "actual": "True",
+        "status": "PASS",
+        "category": "Responsive",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Low"
+      },
+      {
+        "id": "TF-008",
+        "name": "Heading structure",
+        "expected": "Review visible primary heading",
+        "actual": "0 H1 element(s)",
+        "status": "REVIEW",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-009",
+        "name": "Image alt attributes",
+        "expected": "All HTML images declare alt",
+        "actual": "0/1 missing",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-010",
+        "name": "Duplicate element IDs",
+        "expected": "Unique ids",
+        "actual": "0",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-011",
+        "name": "Form field labeling",
+        "expected": "Accessible names; inspect candidates",
+        "actual": "No obvious unlabeled fields",
+        "status": "PASS",
+        "category": "Accessibility",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-012",
+        "name": "Fragment anchors",
+        "expected": "Review anchors without matching static ID",
+        "actual": "0 candidate(s)",
+        "status": "PASS",
+        "category": "HTML",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-013",
+        "name": "JavaScript application coverage",
+        "expected": "Rendered UI requires browser journey",
+        "actual": "Static markup only; scripts not executed",
+        "status": "REVIEW",
+        "category": "Browser",
+        "target": "http://fixture.test/fixture/portfolio",
+        "severity": "Info"
+      }
+    ],
+    "counts": {
+      "PASS": 9,
+      "FAIL": 1,
+      "REVIEW": 2,
+      "ERROR": 0,
+      "INFO": 1,
+      "SKIP": 0
+    },
+    "total": 13,
+    "assets": {
+      "title": "",
+      "links": 0,
+      "forms": 0,
+      "inputs": 0,
+      "images": 1,
+      "scripts": 1
+    },
+    "elapsed_ms": 1,
+    "engine": "Deterministic read-only QA",
+    "fixture": "portfolio",
+    "target_label": "Built-in synthetic site: portfolio"
+  },
+  {
+    "run_id": "1c2aa7f23492",
+    "mode": "repository",
+    "target": "Built-in sample API",
+    "checks": [
+      {
+        "id": "TF-001",
+        "name": "Route discovery",
+        "expected": "Static routes or OpenAPI operations",
+        "actual": "5 discovered across 2 files",
+        "status": "PASS",
+        "category": "Source",
+        "target": "Built-in sample API",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-002",
+        "name": "GET /health",
+        "expected": "[200]",
+        "actual": "200",
+        "status": "PASS",
+        "category": "API",
+        "target": "http://fixture.test/health",
+        "severity": "High"
+      },
+      {
+        "id": "TF-003",
+        "name": "GET /products",
+        "expected": "[200]",
+        "actual": "200",
+        "status": "PASS",
+        "category": "API",
+        "target": "http://fixture.test/products",
+        "severity": "High"
+      },
+      {
+        "id": "TF-004",
+        "name": "GET /orders",
+        "expected": "[200]",
+        "actual": "503",
+        "status": "FAIL",
+        "category": "API",
+        "target": "http://fixture.test/orders",
+        "severity": "High"
+      },
+      {
+        "id": "TF-005",
+        "name": "GET /orders/{order_id}",
+        "expected": "Human-provided parameters or write authorization",
+        "actual": "Not executed",
+        "status": "SKIP",
+        "category": "API",
+        "target": "demo_api.py",
+        "severity": "Medium"
+      },
+      {
+        "id": "TF-006",
+        "name": "POST /orders",
+        "expected": "Human-provided parameters or write authorization",
+        "actual": "Not executed",
+        "status": "SKIP",
+        "category": "API",
+        "target": "demo_api.py",
+        "severity": "Medium"
+      }
+    ],
+    "counts": {
+      "PASS": 3,
+      "FAIL": 1,
+      "REVIEW": 0,
+      "ERROR": 0,
+      "INFO": 0,
+      "SKIP": 2
+    },
+    "total": 6,
+    "assets": {
+      "scanned": 2,
+      "branch": "fixture",
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "source": "demo_api.py",
+          "expected": [
+            200
+          ],
+          "contract_source": "openapi.json",
+          "executable": true
+        },
+        {
+          "method": "GET",
+          "path": "/products",
+          "source": "demo_api.py",
+          "expected": [
+            200
+          ],
+          "contract_source": "openapi.json",
+          "executable": true
+        },
+        {
+          "method": "GET",
+          "path": "/orders",
+          "source": "demo_api.py",
+          "expected": [
+            200
+          ],
+          "contract_source": "openapi.json",
+          "executable": true
+        },
+        {
+          "method": "GET",
+          "path": "/orders/{order_id}",
+          "source": "demo_api.py",
+          "expected": [
+            200
+          ],
+          "contract_source": "openapi.json",
+          "executable": false
+        },
+        {
+          "method": "POST",
+          "path": "/orders",
+          "source": "demo_api.py",
+          "expected": [
+            201
+          ],
+          "contract_source": "openapi.json",
+          "executable": false
+        }
+      ],
+      "base_url": "http://fixture.test",
+      "notes": "Static extraction supports common Python, Express and OpenAPI JSON patterns; no imported code executed."
+    },
+    "elapsed_ms": 5,
+    "engine": "Deterministic read-only QA"
+  }
+]

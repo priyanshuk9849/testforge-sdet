@@ -1,0 +1,3 @@
+-r requirements.txt
+-r requirements-browser.txt
+httpx>=0.27,<1

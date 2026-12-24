@@ -1,0 +1,15 @@
+{
+  "passed": 10,
+  "checks": [
+    "Workspace rendered",
+    "Banking fixture shows 2 failures",
+    "Failure filter produces 2 rows",
+    "Search finds duplicate-ID defect",
+    "Downloaded real ZIP and verified report",
+    "Repository contract shows 1 failure",
+    "Dynamic and write routes skipped",
+    "Private URL block visible",
+    "Mobile retail run passes",
+    "No mobile horizontal page overflow or page errors"
+  ]
+}

@@ -1,0 +1,6 @@
+test_approved_get_contracts (test_generated.GeneratedChecks.test_approved_get_contracts) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.422s
+
+OK
