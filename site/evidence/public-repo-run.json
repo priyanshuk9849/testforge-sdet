@@ -1,0 +1,1058 @@
+{
+  "run_id": "25a9d3701684",
+  "mode": "repository",
+  "target": "https://github.com/psf/httpbin",
+  "checks": [
+    {
+      "id": "TF-001",
+      "name": "Route discovery",
+      "expected": "Static routes or OpenAPI operations",
+      "actual": "60 discovered across 8 files",
+      "status": "PASS",
+      "category": "Source",
+      "target": "https://github.com/psf/httpbin",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-002",
+      "name": "GET /html",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-003",
+      "name": "GET /robots.txt",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-004",
+      "name": "GET /deny",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-005",
+      "name": "GET /ip",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-006",
+      "name": "GET /uuid",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-007",
+      "name": "GET /headers",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-008",
+      "name": "GET /user-agent",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-009",
+      "name": "GET /get",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-010",
+      "name": "GET /anything",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-011",
+      "name": "POST /anything",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-012",
+      "name": "PUT /anything",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-013",
+      "name": "DELETE /anything",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-014",
+      "name": "PATCH /anything",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-015",
+      "name": "TRACE /anything",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-016",
+      "name": "GET /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-017",
+      "name": "POST /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-018",
+      "name": "PUT /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-019",
+      "name": "DELETE /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-020",
+      "name": "PATCH /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-021",
+      "name": "TRACE /anything/<path:anything>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-022",
+      "name": "POST /post",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-023",
+      "name": "PUT /put",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-024",
+      "name": "PATCH /patch",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-025",
+      "name": "DELETE /delete",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-026",
+      "name": "GET /gzip",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-027",
+      "name": "GET /deflate",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-028",
+      "name": "GET /brotli",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-029",
+      "name": "GET /redirect/<int:n>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-030",
+      "name": "GET /redirect-to",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-031",
+      "name": "POST /redirect-to",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-032",
+      "name": "PUT /redirect-to",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-033",
+      "name": "DELETE /redirect-to",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-034",
+      "name": "PATCH /redirect-to",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-035",
+      "name": "TRACE /redirect-to",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-036",
+      "name": "GET /relative-redirect/<int:n>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-037",
+      "name": "GET /absolute-redirect/<int:n>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-038",
+      "name": "GET /stream/<int:n>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-039",
+      "name": "GET /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-040",
+      "name": "POST /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-041",
+      "name": "PUT /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-042",
+      "name": "DELETE /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-043",
+      "name": "PATCH /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-044",
+      "name": "TRACE /status/<codes>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-045",
+      "name": "GET /response-headers",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-046",
+      "name": "POST /response-headers",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-047",
+      "name": "GET /cookies",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-048",
+      "name": "GET /forms/post",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-049",
+      "name": "GET /cookies/set/<name>/<value>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-050",
+      "name": "GET /cookies/set",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-051",
+      "name": "GET /cookies/delete",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-052",
+      "name": "GET /basic-auth/<user>/<passwd>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-053",
+      "name": "GET /hidden-basic-auth/<user>/<passwd>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-054",
+      "name": "GET /bearer",
+      "expected": "Specify authorized deployed base URL",
+      "actual": "Generated candidate; not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-055",
+      "name": "GET /digest-auth/<qop>/<user>/<passwd>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-056",
+      "name": "GET /digest-auth/<qop>/<user>/<passwd>/<algorithm>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-057",
+      "name": "GET /digest-auth/<qop>/<user>/<passwd>/<algorithm>/<stale_after>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-058",
+      "name": "GET /delay/<delay>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-059",
+      "name": "POST /delay/<delay>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-060",
+      "name": "PUT /delay/<delay>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    },
+    {
+      "id": "TF-061",
+      "name": "DELETE /delay/<delay>",
+      "expected": "Human-provided parameters or write authorization",
+      "actual": "Not executed",
+      "status": "SKIP",
+      "category": "API",
+      "target": "httpbin/core.py",
+      "severity": "Medium"
+    }
+  ],
+  "counts": {
+    "PASS": 1,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "ERROR": 0,
+    "INFO": 0,
+    "SKIP": 60
+  },
+  "total": 61,
+  "assets": {
+    "branch": "main",
+    "scanned": 8,
+    "candidate_count": 8,
+    "truncated": false,
+    "routes": [
+      {
+        "method": "GET",
+        "path": "/html",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/robots.txt",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/deny",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/ip",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/uuid",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/headers",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/user-agent",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/get",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "POST",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PATCH",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "TRACE",
+        "path": "/anything",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "POST",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PATCH",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "TRACE",
+        "path": "/anything/<path:anything>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "POST",
+        "path": "/post",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/put",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PATCH",
+        "path": "/patch",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/delete",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/gzip",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/deflate",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/brotli",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/redirect/<int:n>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "POST",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PATCH",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "TRACE",
+        "path": "/redirect-to",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/relative-redirect/<int:n>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/absolute-redirect/<int:n>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/stream/<int:n>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "POST",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PATCH",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "TRACE",
+        "path": "/status/<codes>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/response-headers",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "POST",
+        "path": "/response-headers",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/cookies",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/forms/post",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/cookies/set/<name>/<value>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/cookies/set",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/cookies/delete",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/basic-auth/<user>/<passwd>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/hidden-basic-auth/<user>/<passwd>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/bearer",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": true
+      },
+      {
+        "method": "GET",
+        "path": "/digest-auth/<qop>/<user>/<passwd>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/digest-auth/<qop>/<user>/<passwd>/<algorithm>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/digest-auth/<qop>/<user>/<passwd>/<algorithm>/<stale_after>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "GET",
+        "path": "/delay/<delay>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "POST",
+        "path": "/delay/<delay>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "PUT",
+        "path": "/delay/<delay>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      },
+      {
+        "method": "DELETE",
+        "path": "/delay/<delay>",
+        "source": "httpbin/core.py",
+        "expected": null,
+        "executable": false
+      }
+    ],
+    "base_url": "",
+    "notes": "Static extraction supports common Python, Express and OpenAPI JSON patterns; no imported code executed."
+  },
+  "elapsed_ms": 90,
+  "engine": "Deterministic read-only QA"
+}

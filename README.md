@@ -4,6 +4,8 @@ A guided SDET portfolio project demonstrating bounded functional quality checks,
 
 [![Quality gate](https://github.com/priyanshuk9849/testforge-sdet/actions/workflows/quality.yml/badge.svg)](https://github.com/priyanshuk9849/testforge-sdet/actions/workflows/quality.yml)
 
+[**Open the live interactive portfolio**](https://priyanshuk9849.github.io/testforge-sdet/) · browser-side fixture and contract assertions, report exports, and clearly labeled archived Python-engine evidence. External URL inspection and model inference remain in the full local Python app.
+
 ## Verified portfolio evidence
 
 | Scope | Observed result |
